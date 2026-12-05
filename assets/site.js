@@ -72,12 +72,13 @@
   const typer = $('[data-typer]');
   if (typer && !reduce) {
     const lines = [
-      'Building a research terminal from Reliance Jio’s draft red herring prospectus',
-      'Modelling DCF, comparables, LBO and M&A in a 300-hour valuation program',
-      'Scoring 100 percentile in Fundamentals of Mathematics at IIM Sirmaur',
-      'Running regressions on 60+ quarters of Titan’s financials',
-      'Shipping the complaint system for IIM Sirmaur’s Infra-IT Committee',
-      'Preparing for NISM certification in financial markets'
+      'Cleared the NISM Series XV: Research Analyst Certification Examination',
+      'Turned Jio Platforms’ 500+ page DRHP into a live research terminal',
+      'Called SELL on Kaynes Technology with a ₹3,150 target',
+      'Ranked 1st in the batch in Fundamentals of Mathematics',
+      'Planning 24 sessions as Senior Coordinator at The Neural Network',
+      'Completed the Aspire Leaders Program, Cohort 4',
+      'Building Murmuration, an early warning system for online narratives'
     ];
     let line = 0, pos = lines[0].length, deleting = true;
     const tick = () => {
@@ -279,7 +280,7 @@
     '.cover .statement', '.particulars', '.contents', '.project-index li', '.case--feature .frame', '.figures-block',
     '.pair .case', '.repo', '.entry', '.timeline li', '.percentiles li', '.league', '.plain li', '.sub',
     '.courses tbody tr', '.skills > div', '.col-label', '.education tr', '.contact-lead', '.contact-email',
-    '.contact-actions', '.contact-list > div', '.section-note'
+    '.contact-actions', '.contact-list > div', '.section-note', '.org', '.edu', '.cred', '.skill-group', '.honor', '.langs li', '.langs-title'
   ];
   const revealEls = $$(revealSel.join(','));
   const groups = new Map();
@@ -303,7 +304,7 @@
   /* ---------------------------------------------------------------
      Pointer spotlight on cards, gentle tilt on screenshots
   --------------------------------------------------------------- */
-  $$('.repo, .entry, .particulars').forEach(el => el.setAttribute('data-spotlight', ''));
+  $$('.repo, .entry, .particulars, .org, .edu, .cred, .skill-group, .honor').forEach(el => el.setAttribute('data-spotlight', ''));
   if (finePointer) {
     $$('[data-spotlight]').forEach(el => {
       el.addEventListener('pointermove', e => {
